@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+.swiftpm/
+
+# macOS clutter
+.DS_Store
+
+# Sensitive VPN / runtime user files
+*.conf
+*.log
+state.json
+api_secret
+pending-config.json
+config.json
+config-backup-*.json
